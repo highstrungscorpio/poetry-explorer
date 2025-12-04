@@ -1,0 +1,88 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: 100%;
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+body {
+    flex-grow: 1;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    background: #fafafa;
+    color: #222;
+    min-height: 100vh;
+    height: 100vh;
+    overflow: auto;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.main-content-scrollable {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 32px 20px 0;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.hero-section {
+    width: 100%;
+    background: #f7f7f7;
+    padding: 32px 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.header-section {
+    padding: 0 20px;
+    text-align: center;
+}
+
+.app-title {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 700;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: #222;
+}
+
+.app-subtitle {
+    margin: 6px 0 0;
+    font-size: 18px;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: #555;
+}
+
+/* Center the search bar */
+.search-bar-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 600px) {
+    .app-title {
+        font-size: 26px;
+    }
+    .app-subtitle {
+        font-size: 15px;
+    }
+    .poem-table {
+        width: 100%;
+    }
+}

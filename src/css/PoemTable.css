@@ -1,0 +1,69 @@
+.poem-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: collapse;
+    font-family: 'Inter', sans-serif;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.poem-table th {
+    background: #fafafa;
+    text-align: left;
+    padding: 12px 16px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.poem-table td {
+    padding: 14px 16px;
+    font-size: 15px;
+    color: #333;
+    border-bottom: 1px solid #f1f1f1;
+    max-width: 250px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.truncate-text {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis; /* Display '...' at the point of truncation */
+    white-space: nowrap;
+}
+
+/* Hover interaction */
+.clickable-row {
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+}
+
+.clickable-row:hover {
+    background: #f8f8f8;
+    transform: translateY(-1px);
+}
+
+.sortable {
+    cursor: pointer;
+    user-select: none;
+}
+.sortable:hover {
+    background: #f0f0f0;
+}
+
+.pagination {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    padding: 16px;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
